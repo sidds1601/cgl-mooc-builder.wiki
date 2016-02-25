@@ -66,7 +66,7 @@ This is a list of sites powered by Open edX.  Feel free to add yours, with a sho
 1. [FBMX - by First Finance Group](http://www.fbmx.net/)
 1. [LOMDESS](http://lms.lomdess.fr/) - École en ligne dans le sanitaire & social
 1. [EDUlib](http://www.edulib.org)  a partnership between Université de Montréal, HEC Montréal and Polytechnique Montréal.
-1. [INARES](http://www.inares.org) - 1.1.In1.1.stitut 1.1.Ar1.1.istotélicien d'1.1.É1.1.tudes 1.1.S1.1.cientifiques - Cours en ligne francophone de philosophie.
+1. [INARES](http://www.inares.org) - **In**stitut **Ar**istotélicien d'**É**tudes **S**cientifiques - Cours en ligne francophone de philosophie.
   1. [Github theme repo](https://github.com/inares/edx-theme)
 
 
@@ -168,7 +168,7 @@ This is a list of sites powered by Open edX.  Feel free to add yours, with a sho
 ## Ireland
 1. [Camara](http://learn.camara.org/) - Camara Education
 
-1.1.1.
+***
  
 1. [Aquent](http://edx-dev.aquent.com/)
 1. [metaStudio](http://courses.metaStudio.org) maintained by the [gnowledge lab](http://www.metastudio.org/gnowledge%20lab/)
