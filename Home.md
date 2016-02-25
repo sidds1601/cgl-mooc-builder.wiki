@@ -1,4 +1,4 @@
 Welcome to the cgl-mooc-builder wiki!
 
-* first
-* second
+1. * first
+1. * second
